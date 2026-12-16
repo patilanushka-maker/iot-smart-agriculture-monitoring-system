@@ -1,0 +1,32 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Testing caches and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs, temporary files, and local runtime artifacts
+*.log
+*.tmp
+data/sensor_data.csv
+docs/
